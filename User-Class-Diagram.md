@@ -1,5 +1,3 @@
-##User Class Diagram
-
 | User |
 | ---- |
 | uid |
