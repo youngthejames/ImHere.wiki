@@ -1,6 +1,6 @@
 Welcome to the ImHere wiki!
 
-- Class Diagram
+- CRC Cards
     - [User] (https://github.com/youngthejames/ImHere/wiki/User)
     - [Teacher] (https://github.com/youngthejames/ImHere/wiki/Teacher)
     - [Student] (https://github.com/youngthejames/ImHere/wiki/Student)
