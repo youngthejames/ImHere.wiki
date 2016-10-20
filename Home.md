@@ -9,7 +9,7 @@ Welcome to the ImHere wiki!
 - [Class Relationship Model] (https://github.com/youngthejames/ImHere/wiki)
 - Class Diagrams
     - [User] (https://github.com/youngthejames/ImHere/wiki/User-Class Diagram)
-    - Teacher
-    - Student
-    - Class
-    - Session
+    - [Teacher] (https://github.com/youngthejames/ImHere/wiki/Teacher-Class Diagram)
+    - [Student] (https://github.com/youngthejames/ImHere/wiki/Student-Class Diagram)
+    - [Class] (https://github.com/youngthejames/ImHere/wiki/Class-Class Diagram)
+    - [Session] (https://github.com/youngthejames/ImHere/wiki/Session-Class Diagram)
