@@ -5,3 +5,5 @@
 | uid | Teacher |
 | email | Student |
 | name |
+| Sign in |
+| Create account |
