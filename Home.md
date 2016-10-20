@@ -6,4 +6,10 @@ Welcome to the ImHere wiki!
     - [Student] (https://github.com/youngthejames/ImHere/wiki/Student)
     - [Class] (https://github.com/youngthejames/ImHere/wiki/Class)
     - [Session] (https://github.com/youngthejames/ImHere/wiki/Session)
-- Database Schema
+- [Class Relationship Mode] (https://github.com/youngthejames/ImHere/wiki)
+- Class Diagrams
+    - User
+    - Teacher
+    - Student
+    - Class
+    - Session
