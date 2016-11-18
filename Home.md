@@ -14,4 +14,4 @@ Welcome to the ImHere wiki!
     - [Student] (https://github.com/youngthejames/ImHere/wiki/Student-Class Diagram)
     - [Class] (https://github.com/youngthejames/ImHere/wiki/Class-Class Diagram)
     - [Session] (https://github.com/youngthejames/ImHere/wiki/Session-Class Diagram)
-    - [Request] (https://github.com/youngthejames/ImHere/wiki/Request)
+    - [Change Request] (https://github.com/youngthejames/ImHere/wiki/Request)
