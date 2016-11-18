@@ -3,4 +3,5 @@
 | rid |
 | session |
 | sender |
+| message |
 ||
