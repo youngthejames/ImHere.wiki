@@ -3,8 +3,11 @@
 |Responsibilities|Collaborators|
 |:--------------:|:-----------:|
 | Create Class | Class |
-| Populate Class| Change Request |
-| Open sign-in | Session |
+| Delete Class | Change Request |
+| Populate Class | Session |
+| Remove Students |
+| Open sign-in |
+| Close sign |
 | Check attendance |
 | Add additional teacher |
 | Approve/deny attendance change request |
