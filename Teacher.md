@@ -7,5 +7,5 @@
 | Open sign-in | Session |
 | Check attendance |
 | Add additional teacher |
-| Resolve attendance update request |
+| Approve/deny attendance change request |
 | Delete session |
