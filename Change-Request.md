@@ -4,3 +4,4 @@
 |:--------------:|:-----------:|
 | sid | Student |
 | seid | Session |
+| message |
