@@ -10,3 +10,4 @@
 | delete_session |
 | check_attendance |
 | correct_attendance |
+| add_coteacher |
