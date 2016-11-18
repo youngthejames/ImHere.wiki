@@ -12,4 +12,5 @@
 | correct_attendance |
 | add_coteacher |
 | view_requests |
+| approve_request |
 | delete_request
