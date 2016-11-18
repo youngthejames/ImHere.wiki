@@ -11,3 +11,5 @@
 | check_attendance |
 | correct_attendance |
 | add_coteacher |
+| view_requests |
+| delete_request
